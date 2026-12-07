@@ -3,6 +3,7 @@
 Predicting 30-day client liquidity stress using mobile money behavioral data. Features high-impact rolling aggregations (slopes, cv, ratios), automated hyperparameter tuning (Optuna), robust out-of-fold multi-model ensembling (LightGBM, XGBoost, CatBoost), Platt calibration scaling, and SHAP model explainability.
 
 # Repository Structure
+
 Liquidity-Stress-Prediction/
 │
 ├── README.md
@@ -12,6 +13,7 @@ Liquidity-Stress-Prediction/
 │
 └── data/
     └── (datasets excluded from public GitHub)
+
 The notebook currently reads Train_finance.csv and Test_finance.csv from the directory specified by DATA_DIR. The data/ folder above is a suggested organisation; update DATA_DIR if you adopt it.
 
 # How to Run
